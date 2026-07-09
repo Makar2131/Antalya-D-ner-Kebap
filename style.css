@@ -424,9 +424,11 @@ hr{
 }
 
 .header_menu{
-    flex-direction:column;
-    gap:15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     align-items:center;
+    text-align: center;
+    gap:20px;
 }
 
 .header_anrufen{
